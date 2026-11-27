@@ -1,0 +1,100 @@
+{"id":"yn-001","category":"history","question":"Did the Wright brothers make powered airplane flights in 1903?","answer":"Yes","rationale":"Orville and Wilbur Wright made powered flights in December 1903."}
+{"id":"yn-002","category":"mathematics","question":"Is 0.25 equal to one quarter?","answer":"Yes","rationale":"One divided by four is 0.25."}
+{"id":"yn-003","category":"chemistry","question":"Does a water molecule contain two hydrogen atoms?","answer":"Yes","rationale":"H2O has two hydrogen atoms and one oxygen atom."}
+{"id":"yn-004","category":"biology","question":"Are mushrooms plants?","answer":"No","rationale":"Mushrooms are produced by fungi."}
+{"id":"yn-005","category":"geography","question":"Do the Alps form part of the Rocky Mountains?","answer":"No","rationale":"The Alps are in Europe and the Rocky Mountains are in North America."}
+{"id":"yn-006","category":"astronomy","question":"Is Jupiter closer to the Sun than Earth is?","answer":"No","rationale":"Jupiter is the fifth planet from the Sun and Earth is the third."}
+{"id":"yn-007","category":"mathematics","question":"Is one third larger than one half?","answer":"No","rationale":"One third is smaller than one half."}
+{"id":"yn-008","category":"mathematics","question":"Does a hexagon have six sides?","answer":"Yes","rationale":"A hexagon is a polygon with six sides."}
+{"id":"yn-009","category":"history","question":"Did World War I begin before World War II?","answer":"Yes","rationale":"World War I began in 1914 and World War II began in 1939."}
+{"id":"yn-010","category":"earth_science","question":"Is the troposphere above the stratosphere?","answer":"No","rationale":"The troposphere is below the stratosphere."}
+{"id":"yn-011","category":"geography","question":"Does the Nile flow into the Red Sea?","answer":"No","rationale":"The Nile drains into the Mediterranean Sea."}
+{"id":"yn-012","category":"mathematics","question":"Is 48 divisible by 6 without a remainder?","answer":"Yes","rationale":"Forty-eight equals six times eight."}
+{"id":"yn-013","category":"measurement","question":"Does one kilogram equal one hundred grams?","answer":"No","rationale":"One kilogram equals one thousand grams."}
+{"id":"yn-014","category":"computing","question":"Is zero a valid digit in the binary numeral system?","answer":"Yes","rationale":"Binary uses zero and one as its digits."}
+{"id":"yn-015","category":"mathematics","question":"Does a square have diagonals of equal length?","answer":"Yes","rationale":"A square's two diagonals have equal lengths."}
+{"id":"yn-016","category":"astronomy","question":"Does Earth orbit the Sun?","answer":"Yes","rationale":"Earth completes an orbit around the Sun roughly once a year."}
+{"id":"yn-017","category":"history","question":"Was the Berlin Wall opened in 1989?","answer":"Yes","rationale":"The Berlin Wall's border crossings opened in November 1989."}
+{"id":"yn-018","category":"mathematics","question":"Do the interior angles of a triangle in Euclidean geometry add up to 360 degrees?","answer":"No","rationale":"Their sum is 180 degrees."}
+{"id":"yn-019","category":"geography","question":"Is the Iberian Peninsula in southwestern Europe?","answer":"Yes","rationale":"The peninsula occupies the southwestern end of Europe."}
+{"id":"yn-020","category":"history","question":"Was the Great Fire of London in 1766?","answer":"No","rationale":"The Great Fire of London took place in 1666."}
+{"id":"yn-021","category":"measurement","question":"Does one centimetre equal ten millimetres?","answer":"Yes","rationale":"Ten millimetres make one centimetre."}
+{"id":"yn-022","category":"measurement","question":"Does the kelvin scale assign zero kelvins to absolute zero?","answer":"Yes","rationale":"Absolute zero corresponds to 0 K."}
+{"id":"yn-023","category":"history","question":"Was Machu Picchu built by the ancient Egyptians?","answer":"No","rationale":"Machu Picchu was built by the Inca."}
+{"id":"yn-024","category":"measurement","question":"Does one kilometre equal one hundred metres?","answer":"No","rationale":"One kilometre equals one thousand metres."}
+{"id":"yn-025","category":"geography","question":"Is the Sahara located in South America?","answer":"No","rationale":"The Sahara is in northern Africa."}
+{"id":"yn-026","category":"measurement","question":"Is a watt a unit of length?","answer":"No","rationale":"A watt is a unit of power."}
+{"id":"yn-027","category":"geography","question":"Does the Danube flow into the Black Sea?","answer":"Yes","rationale":"The Danube reaches the Black Sea through its delta."}
+{"id":"yn-028","category":"measurement","question":"Does a rectangle measuring two metres by three metres have an area of six square metres?","answer":"Yes","rationale":"Multiplying its two side lengths gives six square metres."}
+{"id":"yn-029","category":"computing","question":"Does HTML stand for HyperText Markup Language?","answer":"Yes","rationale":"HyperText Markup Language is the phrase abbreviated HTML."}
+{"id":"yn-030","category":"biology","question":"Do penguins breathe underwater using gills?","answer":"No","rationale":"Penguins breathe air with lungs and hold their breath while diving."}
+{"id":"yn-031","category":"computing","question":"Does the standard hexadecimal digit set include the letter G?","answer":"No","rationale":"Hexadecimal uses digits 0 through 9 and letters A through F."}
+{"id":"yn-032","category":"biology","question":"Do adult butterflies have eight legs?","answer":"No","rationale":"Adult butterflies have six legs."}
+{"id":"yn-033","category":"earth_science","question":"Can limestone form from accumulated remains of marine organisms?","answer":"Yes","rationale":"Some limestone forms from calcium carbonate in shells and other skeletal material."}
+{"id":"yn-034","category":"earth_science","question":"Can flowing rivers carry sediment?","answer":"Yes","rationale":"Rivers transport sediment in suspension and along the bed."}
+{"id":"yn-035","category":"chemistry","question":"Are diamond and graphite forms of the same chemical element?","answer":"Yes","rationale":"Both are allotropes of carbon."}
+{"id":"yn-036","category":"english","question":"Does the adjective \"noisy\" mean completely silent?","answer":"No","rationale":"Noisy describes something that makes a lot of noise."}
+{"id":"yn-037","category":"chemistry","question":"Is chlorine the element with the symbol C?","answer":"No","rationale":"C is carbon and chlorine has the symbol Cl."}
+{"id":"yn-038","category":"astronomy","question":"Does a solar eclipse occur when Earth lies directly between the Moon and the Sun?","answer":"No","rationale":"In a solar eclipse the Moon lies between Earth and the Sun."}
+{"id":"yn-039","category":"earth_science","question":"Do glaciers consist mainly of ice?","answer":"Yes","rationale":"Glaciers are large masses of ice formed on land."}
+{"id":"yn-040","category":"english","question":"Does \"opaque\" mean \"transparent\" in English?","answer":"No","rationale":"An opaque object blocks the passage of light."}
+{"id":"yn-041","category":"astronomy","question":"Is Polaris a planet?","answer":"No","rationale":"Polaris is a star system."}
+{"id":"yn-042","category":"chemistry","question":"Is carbon dioxide composed only of carbon atoms?","answer":"No","rationale":"A carbon dioxide molecule contains one carbon atom and two oxygen atoms."}
+{"id":"yn-043","category":"biology","question":"Do blue whales breathe air through lungs?","answer":"Yes","rationale":"Blue whales are mammals and breathe air through lungs."}
+{"id":"yn-044","category":"earth_science","question":"Is the Earth's outer core solid?","answer":"No","rationale":"The outer core is liquid."}
+{"id":"yn-045","category":"chemistry","question":"Is sodium chloride the main compound in ordinary table salt?","answer":"Yes","rationale":"Ordinary table salt is predominantly sodium chloride."}
+{"id":"yn-046","category":"earth_science","question":"Is Earth's crust thicker than its mantle?","answer":"No","rationale":"The mantle is far thicker than the crust."}
+{"id":"yn-047","category":"english","question":"Is \"children\" the standard English plural of \"child\"?","answer":"Yes","rationale":"\"Children\" is the irregular plural of \"child\"."}
+{"id":"yn-048","category":"computing","question":"Are a CPU and a computer monitor the same kind of component?","answer":"No","rationale":"A CPU executes instructions and a monitor presents visual output."}
+{"id":"yn-049","category":"mathematics","question":"Is zero a positive integer?","answer":"No","rationale":"Zero is neither positive nor negative."}
+{"id":"yn-050","category":"biology","question":"Does a typical human heart have four chambers?","answer":"Yes","rationale":"The human heart has two atria and two ventricles."}
+{"id":"yn-051","category":"earth_science","question":"Does water vapor condense to form liquid droplets?","answer":"Yes","rationale":"Condensation is the transition from a gas to a liquid."}
+{"id":"yn-052","category":"computing","question":"Does a USB flash drive need a battery to retain files while unplugged?","answer":"No","rationale":"Its flash memory is nonvolatile."}
+{"id":"yn-053","category":"biology","question":"Does a chicken hatch from an egg?","answer":"Yes","rationale":"A chicken develops and hatches inside an egg."}
+{"id":"yn-054","category":"mathematics","question":"Does squaring 12 give 124?","answer":"No","rationale":"Twelve squared equals 144."}
+{"id":"yn-055","category":"history","question":"Was the Titanic sunk on its second voyage?","answer":"No","rationale":"Titanic sank on its maiden voyage in 1912."}
+{"id":"yn-056","category":"biology","question":"Do flowering plants produce pollen?","answer":"Yes","rationale":"Pollen is part of the reproductive cycle of flowering plants."}
+{"id":"yn-057","category":"history","question":"Did the first modern Olympic Games take place in Athens?","answer":"Yes","rationale":"Athens hosted the first modern Olympic Games in 1896."}
+{"id":"yn-058","category":"geography","question":"Is the Pacific Ocean larger in surface area than the Atlantic Ocean?","answer":"Yes","rationale":"The Pacific Ocean covers a larger area than the Atlantic Ocean."}
+{"id":"yn-059","category":"astronomy","question":"Is Venus the farthest planet from the Sun?","answer":"No","rationale":"Neptune is the farthest of the eight planets from the Sun."}
+{"id":"yn-060","category":"mathematics","question":"Is 21 a prime number?","answer":"No","rationale":"Twenty-one is divisible by three and seven."}
+{"id":"yn-061","category":"english","question":"Does the letter F come after G in the standard English alphabet?","answer":"No","rationale":"F precedes G in the English alphabet."}
+{"id":"yn-062","category":"biology","question":"Is a spider an insect?","answer":"No","rationale":"Spiders are arachnids."}
+{"id":"yn-063","category":"english","question":"Does an antonym express an opposite meaning?","answer":"Yes","rationale":"An antonym is a word with an opposite meaning."}
+{"id":"yn-064","category":"computing","question":"Does one byte contain eight bits in modern standard usage?","answer":"Yes","rationale":"A byte in modern standard usage consists of eight bits."}
+{"id":"yn-065","category":"astronomy","question":"Is Mercury larger in diameter than Earth?","answer":"No","rationale":"Mercury's diameter is smaller than Earth's."}
+{"id":"yn-066","category":"english","question":"Does the English word \"triangle\" contain the letter Z?","answer":"No","rationale":"Triangle is spelled without a Z."}
+{"id":"yn-067","category":"mathematics","question":"Is the product of two negative real numbers positive?","answer":"Yes","rationale":"Two negative factors produce a positive product."}
+{"id":"yn-068","category":"chemistry","question":"Is gold a chemical element?","answer":"Yes","rationale":"Gold is the element with the symbol Au."}
+{"id":"yn-069","category":"astronomy","question":"Does the Solar System lie within the Milky Way galaxy?","answer":"Yes","rationale":"The Solar System is located in the Milky Way."}
+{"id":"yn-070","category":"biology","question":"Do adult frogs feed their young with milk?","answer":"No","rationale":"Frogs are amphibians and lack mammary glands."}
+{"id":"yn-071","category":"computing","question":"Can lossless data compression preserve the original data exactly?","answer":"Yes","rationale":"Lossless decompression reconstructs the original data exactly."}
+{"id":"yn-072","category":"geography","question":"Does the equator cross the mainland of South America?","answer":"Yes","rationale":"The equator crosses mainland Ecuador, Colombia, and Brazil."}
+{"id":"yn-073","category":"english","question":"Does the standard English spelling of \"book\" contain two consecutive O letters?","answer":"Yes","rationale":"Book is spelled B-O-O-K."}
+{"id":"yn-074","category":"earth_science","question":"Does ocean water freeze at a higher temperature than fresh water under the same pressure?","answer":"No","rationale":"Dissolved salts lower the freezing temperature."}
+{"id":"yn-075","category":"chemistry","question":"Is helium a halogen?","answer":"No","rationale":"Helium is a noble gas."}
+{"id":"yn-076","category":"computing","question":"Does sorting the numbers 3, 1, and 2 in ascending order put 3 first?","answer":"No","rationale":"Ascending order starts with the smallest number, 1."}
+{"id":"yn-077","category":"measurement","question":"Is the litre a unit of volume?","answer":"Yes","rationale":"A litre measures volume."}
+{"id":"yn-078","category":"geography","question":"Is Madagascar in the Atlantic Ocean?","answer":"No","rationale":"Madagascar lies in the Indian Ocean."}
+{"id":"yn-079","category":"astronomy","question":"Is Saturn a planet with rings?","answer":"Yes","rationale":"Saturn has a prominent system of rings."}
+{"id":"yn-080","category":"measurement","question":"Is a right angle measured as forty-five degrees?","answer":"No","rationale":"A right angle measures ninety degrees."}
+{"id":"yn-081","category":"biology","question":"Do typical human red blood cells contain hemoglobin?","answer":"Yes","rationale":"Hemoglobin in red blood cells binds and carries oxygen."}
+{"id":"yn-082","category":"measurement","question":"Does one hour contain sixty minutes?","answer":"Yes","rationale":"An hour contains sixty minutes."}
+{"id":"yn-083","category":"earth_science","question":"Can volcanic lava cool and form solid rock?","answer":"Yes","rationale":"Cooling lava solidifies into igneous rock."}
+{"id":"yn-084","category":"measurement","question":"Is a pascal a unit of electric current?","answer":"No","rationale":"The pascal measures pressure and the ampere measures electric current."}
+{"id":"yn-085","category":"computing","question":"Is a computer keyboard an input device?","answer":"Yes","rationale":"A keyboard passes user input to a computer."}
+{"id":"yn-086","category":"astronomy","question":"Is the Sun a star?","answer":"Yes","rationale":"The Sun is a star at the center of the Solar System."}
+{"id":"yn-087","category":"english","question":"Is \"mice\" the standard English plural of \"moose\"?","answer":"No","rationale":"\"Moose\" is the usual plural of \"moose\"."}
+{"id":"yn-088","category":"geography","question":"Are the Andes located in Europe?","answer":"No","rationale":"The Andes run along the western side of South America."}
+{"id":"yn-089","category":"computing","question":"Can a standard unsigned 8-bit integer represent the value 256?","answer":"No","rationale":"Its representable values run from 0 through 255."}
+{"id":"yn-090","category":"geography","question":"Is Mount Everest in the Himalayas?","answer":"Yes","rationale":"Mount Everest is part of the Himalayas."}
+{"id":"yn-091","category":"earth_science","question":"Is an earthquake's epicenter the point deep underground where rupture begins?","answer":"No","rationale":"The epicenter is at the surface above the underground focus."}
+{"id":"yn-092","category":"history","question":"Did the Roman Empire fall in the West before Julius Caesar was assassinated?","answer":"No","rationale":"Caesar was assassinated in 44 BCE and the Western Roman Empire fell centuries later."}
+{"id":"yn-093","category":"chemistry","question":"Does an oxygen atom have six protons?","answer":"No","rationale":"Oxygen has atomic number eight and therefore eight protons."}
+{"id":"yn-094","category":"english","question":"Is \"quickly\" an adverb in the sentence \"She quickly left\"?","answer":"Yes","rationale":"\"Quickly\" modifies the verb \"left\"."}
+{"id":"yn-095","category":"chemistry","question":"Is a mixture of sand and sugar a single chemical compound?","answer":"No","rationale":"Mixing them leaves the constituents physically mixed without making them one compound."}
+{"id":"yn-096","category":"astronomy","question":"Does Mars have two natural moons?","answer":"Yes","rationale":"Mars has two moons, Phobos and Deimos."}
+{"id":"yn-097","category":"history","question":"Did the French Revolution of 1789 begin in the twentieth century?","answer":"No","rationale":"The year 1789 falls in the eighteenth century."}
+{"id":"yn-098","category":"english","question":"Is \"wrote\" the standard English simple past tense of \"write\"?","answer":"Yes","rationale":"\"Wrote\" is the simple past form of \"write\"."}
+{"id":"yn-099","category":"history","question":"Did Apollo 11 land humans on the Moon in 1969?","answer":"Yes","rationale":"Apollo 11 landed on the Moon in July 1969."}
+{"id":"yn-100","category":"chemistry","question":"Does a neutral atom have equal numbers of protons and electrons?","answer":"Yes","rationale":"Equal positive and negative charges make a neutral atom."}

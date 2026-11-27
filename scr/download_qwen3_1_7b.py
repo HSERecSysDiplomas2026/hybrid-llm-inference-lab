@@ -1,0 +1,5 @@
+from _download_model import download_model
+
+
+if __name__ == "__main__":
+    download_model("Qwen/Qwen3-1.7B", "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e")
