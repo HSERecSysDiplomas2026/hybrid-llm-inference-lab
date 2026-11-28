@@ -79,8 +79,17 @@ def main():
                 return_dict=True,
                 return_tensors="pt",
             ).to(device)
+            prompt_length = inputs["input_ids"].shape[-1]
+            yes_id, = tokenizer.encode("Yes", add_special_tokens=False)
+            no_id, = tokenizer.encode("No", add_special_tokens=False)
+            end_id = tokenizer.convert_tokens_to_ids("<|im_end|>")
+
+            def allowed_tokens(_batch_id, sequence):
+                if sequence.shape[-1] == prompt_length:
+                    return [yes_id, no_id]
+                return [end_id]
             start = perf_counter()
-            generated = model.generate(**inputs, generation_config=generation)
+            generated = model.generate(**inputs, generation_config=generation, prefix_allowed_tokens_fn=allowed_tokens,)
             generation_seconds = perf_counter() - start
             new_tokens = generated[0, inputs["input_ids"].shape[-1]:]
             raw_text = tokenizer.decode(new_tokens, skip_special_tokens=True, clean_up_tokenization_spaces=False)
